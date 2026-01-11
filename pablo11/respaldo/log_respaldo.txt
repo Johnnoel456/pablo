@@ -1,0 +1,33 @@
+25/11/2025 09:25:15 - FALLO - Ocurrió un error: File 'c:\pablo\pablo10\datos.dbf' does not exist.
+25/11/2025 09:25:41 - FALLO - Ocurrió un error: File 'c:\pablo\pablo10\datos.dbf' does not exist.
+25/11/2025 09:26:27 - FALLO - Ocurrió un error: File is in use.
+25/11/2025 09:30:35 - FALLO - Ocurrió un error: File is in use.
+25/11/2025 09:32:34 - FALLO - Ocurrió un error: File is in use.
+25/11/2025 09:38:05 - FALLO - Ocurrió un error: File is in use.
+25/11/2025 09:38:58 - EXITO - El respaldo se realizó correctamente.
+25/11/2025 09:39:59 - EXITO - El respaldo se realizó correctamente.
+25/11/2025 09:42:53 - EXITO - El respaldo se realizó correctamente.
+25/11/2025 09:43:26 - EXITO - El respaldo se realizó correctamente.
+25/11/2025 10:41:32 - EXITO - El respaldo se realizó correctamente.
+25/11/2025 10:42:24 - EXITO - El respaldo se realizó correctamente.
+25/11/2025 10:43:40 - EXITO - El respaldo se realizó correctamente.
+25/11/2025 11:26:38 - EXITO - El respaldo se realizó correctamente.
+25/11/2025 11:53:19 - EXITO - El respaldo se realizó correctamente.
+25/11/2025 11:55:02 - FALLO - Ocurrió un error: File 'c:\pablo\pablo10\usuaario.dbf' does not exist.
+25/11/2025 12:00:30 - EXITO - El respaldo se realizó correctamente.
+25/11/2025 12:01:05 - FALLO - Ocurrió un error: File 'c:\pablo\pablo10\usuaario.dbf' does not exist.
+02/12/2025 08:55:08 - FALLO - Ocurrió un error: File 'c:\pablo\pablo10\usuaario.dbf' does not exist.
+02/12/2025 08:55:55 - EXITO - El respaldo se realizó correctamente.
+02/12/2025 08:58:52 - EXITO - El respaldo se realizó correctamente.
+02/12/2025 09:00:52 - EXITO - El respaldo se realizó correctamente.
+02/12/2025 09:16:25 - EXITO - El respaldo se realizó correctamente.
+DETALLE BORRADO:
+Borrado: USUARIO_32332.DBF
+Borrado: USUARIO_32452.DBF
+
+02/12/2025 09:26:22 - EXITO - El respaldo se realizó correctamente.
+02/12/2025 09:41:27 - EXITO - El respaldo se realizó correctamente. (Aviso: no se pudo borrar el respaldo anterior: File is in use.)
+02/12/2025 09:43:40 - EXITO - El respaldo se realizó correctamente.
+02/12/2025 09:52:21 - EXITO - El respaldo se realizó correctamente.
+02/12/2025 10:35:07 - EXITO - El respaldo se realizó correctamente.
+02/12/2025 10:36:33 - EXITO - El respaldo se realizó correctamente.

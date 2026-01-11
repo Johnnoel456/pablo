@@ -1,0 +1,4 @@
+SELECT *
+SUM(cantidad) AS TotalProduccion ;
+FROM CLIENTES ;
+WHERE MONTH(fecha) = 11 AND YEAR(fecha) = 2025 ;
